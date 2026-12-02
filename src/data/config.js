@@ -1,7 +1,7 @@
 // ===== EDIT EVERYTHING HERE =====
 export const wedding = {
   groom: { name: 'Aarav', photo: '/images/img 3.png', bio: 'Son of Mr. & Mrs. Sharma. A calm soul with a big heart.' },
-  bride: { name: 'Ananya', photo: '/images/img 2.png', bio: 'Daughter of Mr. & Mrs. Verma. Full of grace and laughter.' },
+  bride: { name: 'Ananya', photo: '/images/img23.png', bio: 'Daughter of Mr. & Mrs. Verma. Full of grace and laughter.' },
   tagline: 'Together with our families, we invite you to celebrate our wedding',
   dateLabel: '14 February 2027',
   date: '2027-02-14T11:00:00+05:30', // used by the countdown
