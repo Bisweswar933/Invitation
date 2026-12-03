@@ -22,7 +22,7 @@ export const wedding = {
   gallery: ['/images/img 8.png', '/images/img 10.png', '/images/img 12.png', '/images/img 13.png', '/images/img 9.png', '/images/img 1.jpeg'],
   venue: { name: 'The Royal Palace Lawns', address: 'Palace Road, Jaipur, Rajasthan 302001' },
   // RSVP: add a WhatsApp number (country code, digits only) to receive replies. Leave '' for demo mode.
-  rsvp: { whatsapp: '917377716962' },
+  rsvp: { whatsapp: '919110817016' },
   shareMessage: 'You are warmly invited to the wedding of Aarav & Ananya on 14 February 2027.',
   theme: { primary: '#5a0d18', primaryDeep: '#2a0509', accent: '#c9a24b', accentLight: '#e8c871', cream: '#fbf3e4', ink: '#2a0d10' },
 };
